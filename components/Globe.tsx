@@ -473,7 +473,7 @@ const Globe: React.FC<GlobeProps> = ({
   // Handle dino position/state updates
   useEffect(() => {
     updateDinos();
-  }, [timeAgo, showDinosaurFossils, selectedDino, dinosaurPositions]);
+  }, [timeAgo, showDinosaurFossils, selectedDino]);
 
   return (
     <div ref={containerRef} className="w-full h-full cursor-grab active:cursor-grabbing">

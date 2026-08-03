@@ -17,12 +17,14 @@ const Header: React.FC = () => {
         <div className="flex items-center justify-between">
           {/* Logo */}
           <a href="#explore" className="flex items-center space-x-2.5 group">
-            <div className="w-9 h-9 rounded-lg bg-gradient-to-tr from-cyan-500 to-blue-600 flex items-center justify-center shadow-[0_0_15px_rgba(34,211,238,0.4)] group-hover:scale-105 transition-transform duration-300">
-              <svg className="w-5.5 h-5.5 text-black" fill="none" stroke="currentColor" strokeWidth="2.5" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" d="M12 3v18M3 12h18M12 3a9 9 0 0 1 9 9m-9-9a9 9 0 0 0-9 9m9 9a9 9 0 0 1 9-9m-9 9a9 9 0 0 0-9-9" />
-              </svg>
+            <div className="w-9 h-9 flex items-center justify-center group-hover:scale-105 transition-transform duration-300">
+              <img
+                src="https://cdn.builder.io/api/v1/image/assets%2Ff029173b59b44d369f23febe78852e57%2F8be41dbad6b8424285b59eb2258a626e"
+                alt="Clear Sky Innovations Logo"
+                className="w-full h-full object-contain"
+              />
             </div>
-            <span className="text-lg md:text-xl font-black tracking-widest text-white font-sans uppercase">
+            <span className="text-lg md:text-xl font-black tracking-widest text-white font-sans uppercase hidden sm:inline">
               Pangaea <span className="text-cyan-400 font-light">AI</span>
             </span>
           </a>
@@ -35,15 +37,6 @@ const Header: React.FC = () => {
             <a href="#metrics" className="text-xs font-bold text-gray-300 hover:text-cyan-400 transition-colors uppercase tracking-widest">Metrics</a>
           </nav>
 
-          {/* Right Action */}
-          <div className="flex items-center">
-            <a
-              href="#explore"
-              className="px-4 py-2 text-xs font-bold uppercase tracking-wider text-cyan-400 border border-cyan-500/30 rounded-xl hover:bg-cyan-500/10 hover:border-cyan-400 transition-all duration-300 shadow-[0_0_15px_rgba(34,211,238,0.1)] hover:shadow-[0_0_20px_rgba(34,211,238,0.3)] hover:-translate-y-0.5 active:translate-y-0"
-            >
-              Launch Console
-            </a>
-          </div>
         </div>
       </div>
     </header>
