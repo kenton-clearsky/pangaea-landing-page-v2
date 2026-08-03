@@ -107,7 +107,7 @@ const App: React.FC = () => {
         })
         .finally(() => setIsLoadingBoundaries(false));
     }
-  }, [displayTimeAgo, showPlateBoundaries, plateBoundariesFrames]);
+  }, [displayTimeAgo, showPlateBoundaries]);
 
   useEffect(() => {
     if (!isPlaying) return;
