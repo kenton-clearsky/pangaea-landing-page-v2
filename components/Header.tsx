@@ -37,15 +37,6 @@ const Header: React.FC = () => {
             <a href="#metrics" className="text-xs font-bold text-gray-300 hover:text-cyan-400 transition-colors uppercase tracking-widest">Metrics</a>
           </nav>
 
-          {/* Right Action */}
-          <div className="flex items-center">
-            <a
-              href="#explore"
-              className="px-4 py-2 text-xs font-bold uppercase tracking-wider text-cyan-400 border border-cyan-500/30 rounded-xl hover:bg-cyan-500/10 hover:border-cyan-400 transition-all duration-300 shadow-[0_0_15px_rgba(34,211,238,0.1)] hover:shadow-[0_0_20px_rgba(34,211,238,0.3)] hover:-translate-y-0.5 active:translate-y-0"
-            >
-              Launch Console
-            </a>
-          </div>
         </div>
       </div>
     </header>
